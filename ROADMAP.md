@@ -46,8 +46,9 @@ comparação numérica direta entre máquinas diferentes.
 Objetivo: entender o comportamento atual sem alterar a semântica dos
 benchmarks.
 
-- Criar uma matriz de suporte inicial: GCC e Clang atuais; Open MPI e MPICH;
-  Linux em x86-64.
+- Definir como matriz mínima inicial: GCC atual e Open MPI em Linux x86-64.
+  Clang e MPICH são verificações de portabilidade futuras, não requisitos para
+  o lançamento inicial.
 - Compilar cada aplicação e cada implementação, registrando erros, warnings e
   dependências implícitas.
 - Executar um conjunto de entradas pequenas e registrar quais variantes
