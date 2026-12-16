@@ -25,6 +25,21 @@ the grayscale range.
 Reference coordinates are zero-based. The complete square window centered at
 the reference coordinates must fit inside the image.
 
+A score is computed for every valid center: every position whose complete
+square window fits inside the image, including centers whose window touches
+the image border. An image of `height` by `width` with radius `r` therefore
+has `(height - 2r) * (width - 2r)` valid centers.
+
+## Timed region
+
+When built with `ELAPSEDTIME`, the reported execution time covers only the
+score loop over the valid centers. Input parsing and validation, computing
+the reference histogram, and printing the result summary are outside the
+timed region. Parallel implementations must keep the same scope: setup such
+as preparing or distributing the reference histogram stays outside the timed
+region, while intrinsically sequential steps between parallel regions, such
+as combining partial results, stay inside it.
+
 The program prints a deterministic result summary outside the timed region:
 
 ```text

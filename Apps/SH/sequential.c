@@ -187,7 +187,8 @@ int main(int argc, char **argv) {
 
     if (radius > (SIZE_MAX - 1) / 2 || image.height <= 2 * radius ||
         image.width <= 2 * radius || reference_row < radius || reference_column < radius ||
-        reference_row + radius >= image.height || reference_column + radius >= image.width) {
+        reference_row > image.height - radius - 1 ||
+        reference_column > image.width - radius - 1) {
         fprintf(stderr, "Reference window does not fit inside the image.\n");
         free(image.pixels);
         return EXIT_FAILURE;
