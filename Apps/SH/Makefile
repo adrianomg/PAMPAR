@@ -6,7 +6,7 @@ all: sequential$(EXEC_EXT) openmp$(EXEC_EXT) pthread$(EXEC_EXT) mpi1$(EXEC_EXT) 
 	@echo "DONE!"
 
 test-sequential: sequential$(EXEC_EXT)
-	./tests/test_sequential.sh ./sequential$(EXEC_EXT)
+	sh ./tests/test_sequential.sh ./sequential$(EXEC_EXT)
 
 sequential$(EXEC_EXT): sequential.c
 	$(CC) -o $@ $< $(MACRO) $(CFLAGS) $(LDLIBS)
