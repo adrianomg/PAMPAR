@@ -18,6 +18,10 @@ referência de corretude para variantes paralelas.
   uma verificação de corretude com entrada pequena e tolerância explícita.
 - Preserve acesso direto: compile e execute aplicações por comandos simples e
   documentados; não introduza dependência desnecessária em menus interativos.
+- Starting with the next change, write all new repository artifacts in English,
+  including documentation, issue and pull-request titles/bodies, commit
+  messages, source comments, and user-facing command output. Do not translate
+  existing Portuguese material unless a task explicitly asks for it.
 - Não altere a definição do problema, conjuntos de entrada, região temporizada
   ou tolerância numérica sem registrar a decisão e pedir aprovação quando ela
   não estiver definida.

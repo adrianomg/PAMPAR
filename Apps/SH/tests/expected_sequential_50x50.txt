@@ -1,0 +1,1 @@
+RESULT valid_pixels=1936 checksum=539329319 min_score=0 max_score=249
